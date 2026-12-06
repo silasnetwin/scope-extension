@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Release artifacts
+release/
+*.zip
+
+# Generated assets (rebuilt by scripts/prepare-assets.mjs)
+public/tesseract/
+public/tessdata/
+public/icons/
+
+# Tests / local artifacts
+tests/artifacts/
+artifacts-*.png
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

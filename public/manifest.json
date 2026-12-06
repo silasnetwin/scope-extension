@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "SCOPE",
+  "short_name": "SCOPE",
+  "version": "1.0.0",
+  "description": "Capture screenshots, extract text locally with OCR, and keep them in a private library.",
+  "minimum_chrome_version": "116",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Open SCOPE",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["activeTab", "scripting", "storage", "alarms", "downloads"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "open-scope": {
+      "suggested_key": { "default": "Alt+Shift+S" },
+      "description": "Open SCOPE"
+    },
+    "capture-rectangle": {
+      "suggested_key": { "default": "Alt+Shift+A" },
+      "description": "Start rectangle selection"
+    },
+    "capture-freehand": {
+      "suggested_key": { "default": "Alt+Shift+F" },
+      "description": "Start freehand selection"
+    },
+    "capture-fullpage": {
+      "suggested_key": { "default": "Alt+Shift+P" },
+      "description": "Capture full page"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; worker-src 'self'"
+  }
+}

@@ -20,6 +20,8 @@ Most screenshot tools stop at the image. SCOPE goes further: it captures the exa
 
 No cloud. No analytics. No tracking. No data leaves your browser.
 
+> Fork of [silasnetwin/scope-extension](https://github.com/silasnetwin/scope-extension).
+
 ## Features
 
 - **Three capture modes**
@@ -92,8 +94,8 @@ SCOPE will appear in your toolbar.
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/scope.git
-cd scope
+git clone https://github.com/syphon161/scope-extension.git
+cd scope-extension
 
 # Install dependencies
 npm install

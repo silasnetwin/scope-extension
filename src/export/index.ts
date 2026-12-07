@@ -1,6 +1,5 @@
-import type { LayoutDocument } from '@/shared/types';
+import type { LayoutDocument, Settings } from '@/shared/types';
 import { slugify } from '@/shared/utils';
-import type { ImageQuality, Settings } from '@/shared/types';
 import { exportJpeg } from './jpeg';
 import { buildMarkdownExport } from './markdown';
 import { exportPng } from './png';
@@ -72,15 +71,4 @@ export async function buildExport(format: ExportFormat, input: ExportInput): Pro
   }
 }
 
-export function maxAreaForQuality(quality: ImageQuality): number {
-  switch (quality) {
-    case 'original':
-      return 180_000_000;
-    case 'balanced':
-      return 64_000_000;
-    case 'compact':
-      return 24_000_000;
-    default:
-      return 64_000_000;
-  }
-}
+

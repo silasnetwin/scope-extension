@@ -14,6 +14,7 @@ import {
 } from './capture-orchestrator';
 
 installRetentionAlarmListener();
+ensureRetentionAlarm();
 
 async function initialize(): Promise<void> {
   try {
